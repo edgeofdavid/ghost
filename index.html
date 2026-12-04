@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern Blogging with Ghost: From First Post to Paid Subscribers</title>
+<meta name="description" content="Run your blog, newsletter, and paid subscriptions from one platform. Learn my exact Ghost setup, step by step.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1320}
+.pg{font-family:'Poppins',system-ui,sans-serif;color:#F4F6FB;background:#0E1320;line-height:1.65;font-size:17px;overflow-x:hidden}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.pg h1,.pg h2,.pg h3{font-family:'Poppins',sans-serif;font-weight:700;line-height:1.1;margin:0;letter-spacing:-0.02em}
+.sec{padding:88px 0}
+.alt{background:#121A2B}
+.glow{background:radial-gradient(ellipse at 50% 0%,#1B2A52 0%,#0E1320 70%)}
+.hl{color:#38BDF8}
+.btn{display:inline-block;background:#22C55E;color:#08110B;font-weight:700;font-size:18px;padding:16px 32px;border-radius:12px;text-decoration:none;min-height:44px;box-sizing:border-box;box-shadow:0 8px 24px rgba(34,197,94,.35)}
+.btn:hover{background:#4ADE80;color:#08110B}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:#172036;border:1px solid #26324D;border-radius:16px;padding:28px}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{margin:0}
+.eyebrow{font-size:14px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#38BDF8;margin-bottom:20px}
+.eyebrow:after{content:"";display:block;width:44px;height:3px;border-radius:2px;background:#38BDF8;margin-top:8px}
+.center .eyebrow:after{margin-left:auto;margin-right:auto}
+.mut{color:#B6BED0}
+.old{text-decoration:line-through;color:#8B95AB;font-weight:500}
+.price{font-weight:700;font-size:48px;letter-spacing:-0.02em}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+.pills{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 36px}
+.pill{border:1px solid #2B3752;background:#18223A;border-radius:999px;padding:8px 18px;font-size:15px;font-weight:500;color:#E6EAF3}
+.faq{border-top:1px solid #26324D;padding:28px 0}
+.faq h3{font-size:21px;margin-bottom:10px}
+.faq p{margin:0}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:56px;align-items:center}
+.mock{position:relative;padding:44px 0}
+.browser{background:#F5F7FB;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.bar{background:#E4E8F0;padding:12px 16px;display:flex;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%}
+.float{position:absolute;background:#fff;color:#15171A;border-radius:16px;padding:14px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.float b{display:block;font-size:16px;font-weight:500}
+.float span{display:block;font-size:13px;color:#5B6475}
+.ico{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+@media(max-width:700px){.sec{padding:56px 0}.pg h1{font-size:40px !important}.pg h2{font-size:30px !important}.price{font-size:38px}.hero{gap:24px}}
+</style>
+
+</head>
+<body>
+
+<div class="pg">
+
+<section class="sec glow" style="padding-top:80px">
+<div class="w hero">
+<div>
+<div class="eyebrow">Edge of David</div>
+<h1 style="font-size:60px;margin-bottom:20px">Modern Blogging <span class="hl">with Ghost</span></h1>
+<p class="mut" style="font-size:22px;margin:0 0 24px">From first post to paid subscribers. Run your blog, newsletter, and paid subscriptions from one platform, with my exact setup shown step by step.</p>
+<div class="pills"><span class="pill">Site Design</span><span class="pill">Blog</span><span class="pill">Newsletter</span><span class="pill">Paid Subscriptions</span><span class="pill">AI Content Workflow</span></div>
+<div class="cta-row">
+<a class="btn" href="https://edgeofdavid.gumroad.com/l/ghost">Get instant access for $39</a>
+<span class="mut"><span class="old">$97</span> &nbsp;Launch price</span>
+</div>
+<p class="mut" style="font-size:14px;margin:18px 0 0">Ghost’s hosted plans are billed by Ghost, and a free trial is available.</p>
+</div>
+<div class="mock" aria-hidden="true">
+<div class="float" style="top:0;right:0"><div class="ico" style="background:#DDF1FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84C6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><b>Newsletter sent</b><span>Straight to inboxes</span></div></div>
+<div class="browser" style="margin-top:36px">
+<div class="bar"><div class="dot" style="background:#FF5F57"></div><div class="dot" style="background:#FEBC2E"></div><div class="dot" style="background:#28C840"></div></div>
+<div style="padding:28px 28px 56px">
+<div style="background:linear-gradient(135deg,#38BDF8,#6366F1);border-radius:12px;padding:28px 24px;color:#fff"><div style="font-size:24px;font-weight:700">Your first post</div><div style="font-size:15px">Write it. Send it. Get paid.</div></div>
+<div style="margin:28px 0 28px"><div style="height:10px;border-radius:5px;background:#D5DBE6;width:95%;margin-bottom:14px"></div><div style="height:10px;border-radius:5px;background:#D5DBE6;width:78%;margin-bottom:14px"></div><div style="height:10px;border-radius:5px;background:#D5DBE6;width:88%;margin-bottom:14px"></div><div style="height:10px;border-radius:5px;background:#D5DBE6;width:55%"></div></div>
+<div style="display:flex;gap:12px"><div style="flex:1;border:2px solid #D5DBE6;background:#fff;border-radius:10px;padding:10px 14px;color:#6B7487;font-size:15px">you@email.com</div><div style="background:#111;color:#fff;border-radius:10px;padding:10px 22px;font-size:15px;font-weight:500">Subscribe</div></div>
+</div>
+</div>
+<div class="float" style="bottom:0;right:-8px"><div class="ico" style="background:#DCF8E6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M16 7.5c-.8-1.2-2.3-2-4-2-2.2 0-4 1.1-4 3s1.6 2.6 4 3 4 1.1 4 3-1.8 3-4 3c-1.8 0-3.3-.8-4.2-2"/></svg></div><div><b>New paid subscriber</b><span>Monthly plan</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt">
+<div class="w" style="max-width:860px">
+<div class="eyebrow">The problem</div>
+<h2 style="font-size:42px;margin-bottom:24px">Most blogging setups are a stack of add-ons.</h2>
+<p class="mut" style="margin:0 0 20px">Email needs one tool. SEO needs a plugin. Paid subscriptions need another service and another login. Each piece has its own settings, its own updates, and its own way of breaking the others.</p>
+<p class="mut" style="margin:0 0 20px">New bloggers spend weeks wiring things together before a single post goes live. Once the site exists, the next hurdle is the blank page, and consistent publishing is the thing that builds an audience and the thing most people stall on.</p>
+<p class="mut" style="margin:0">The result is a site that is hard to maintain, a newsletter that never launches, and a revenue goal that stays on the someday list.</p>
+</div>
+</section>
+
+<section class="sec">
+<div class="w">
+<div class="eyebrow">The solution</div>
+<h2 style="font-size:42px;max-width:760px;margin-bottom:24px">One platform, one dashboard, and the exact system I use every week.</h2>
+<p class="mut" style="max-width:760px;margin:0 0 40px">I run my blog, send my email newsletter, and sell paid subscriptions all on Ghost. The hosted version at Ghost.org has email, SEO, and paid subscriptions built in, so your setup stays simple, fast, and easy to maintain. In this course I break down every step of how I set it up, then show how I use AI tools like Claude to create content faster.</p>
+<div class="grid">
+<div class="card"><h3>Launch the blog</h3><p class="mut">Set up your Ghost site, connect your own custom domain, customize your theme, and publish polished posts and pages.</p></div>
+<div class="card"><h3>Grow the list</h3><p class="mut">Configure your email newsletter and send content straight to your readers’ inboxes.</p></div>
+<div class="card"><h3>Earn with paid subscriptions</h3><p class="mut">Turn on paid subscriptions so your writing can support itself and earn revenue.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt">
+<div class="w">
+<div class="eyebrow">Why it works for you</div>
+<h2 style="font-size:42px;max-width:760px;margin-bottom:40px">Built for people who want a clear path from zero to a live site.</h2>
+<div class="grid">
+<div class="card"><h3>Beginners welcome</h3><p class="mut">The course starts at the very beginning, and everything happens in Ghost’s dashboard with no coding required.</p></div>
+<div class="card"><h3>Nothing to maintain</h3><p class="mut">The hosted version means no servers and no software updates to manage, so your time goes into writing.</p></div>
+<div class="card"><h3>Follow along live</h3><p class="mut">Each lecture is a screen-share walkthrough. Pause, repeat the step on your own site, and move on.</p></div>
+<div class="card"><h3>Ready for new creators</h3><p class="mut">Bloggers, business owners launching a content brand, and writers who want to offer free and paid subscriptions all fit the same path.</p></div>
+<div class="card"><h3>You own it</h3><p class="mut">Your domain, your audience, and your list. You finish with a blog and newsletter system you fully control.</p></div>
+<div class="card"><h3>Faster publishing</h3><p class="mut">You learn practical ways to use Claude to brainstorm, outline, draft, and refine while keeping your own voice.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="w" style="max-width:860px">
+<div class="eyebrow">What else is included</div>
+<h2 style="font-size:42px;margin-bottom:24px">The details that usually get skipped.</h2>
+<p class="mut" style="margin:0 0 40px">Beyond the basics, the course covers the settings and extras that make a Ghost site feel finished.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(360px,1fr))">
+<div class="card"><h3>Pricing breakdown and Ghost 6.0</h3><p class="mut">A clear look at what Ghost costs, plus what is new in Ghost 6.0 and why it matters.</p></div>
+<div class="card"><h3>Custom and sending domains</h3><p class="mut">Connect your own domain and set up a sending domain so your newsletters reach inboxes.</p></div>
+<div class="card"><h3>Portal, announcement bar, and menus</h3><p class="mut">The reader-facing pieces that handle sign-ups, subscriptions, and navigation.</p></div>
+<div class="card"><h3>Themes and the theme marketplace</h3><p class="mut">Customize your look to match your brand, or pick a new theme from the marketplace.</p></div>
+<div class="card"><h3>SEO, analytics, and 301 redirects</h3><p class="mut">Use Ghost’s built-in tools to track growth and keep old links working.</p></div>
+<div class="card"><h3>Cards, tags, and essential pages</h3><p class="mut">Make content richer, keep it organized, and set up the pages every newsletter site needs.</p></div>
+<div class="card"><h3>A full generative AI section</h3><p class="mut">Images, outlines, meta descriptions, and titles, using the workflow I rely on for content my audience loves and that converts.</p></div>
+<div class="card"><h3>Support and a guarantee</h3><p class="mut">Ask me questions about the course material and your Ghost setup, and I will help within reason. Covered by a money-back guarantee, [REFUND WINDOW].</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt">
+<div class="w" style="max-width:860px">
+<div class="eyebrow">FAQ</div>
+<h2 style="font-size:42px;margin-bottom:32px">Frequently asked questions</h2>
+<div class="faq"><h3>Do I need any technical experience?</h3><p class="mut">None. The course starts from the very beginning and everything is done through Ghost’s dashboard, with no coding required.</p></div>
+<div class="faq"><h3>Does this cover hosted Ghost or self-hosting?</h3><p class="mut">This course uses the hosted version of Ghost, found at Ghost.org, so you do not need to manage servers or software updates.</p></div>
+<div class="faq"><h3>Do I need to pay for Ghost separately?</h3><p class="mut">Yes. Ghost offers a free trial so you can see if it fits. After that, Ghost’s hosted plans are billed by Ghost, separately from this course. Current pricing is on their website.</p></div>
+<div class="faq"><h3>Do I need my own domain?</h3><p class="mut">It is highly recommended. I show you how to connect a custom domain to your Ghost site.</p></div>
+<div class="faq"><h3>Will I learn how to charge for paid subscriptions?</h3><p class="mut">Yes. You learn how to set up paid subscriptions so your readers can support your writing and you can earn revenue from it.</p></div>
+<div class="faq"><h3>Do I need to know how to use AI?</h3><p class="mut">No. The course shows you how to use AI tools like Claude to create content, starting with the basics.</p></div>
+<div class="faq"><h3>What kind of support do I get?</h3><p class="mut">You can contact me with questions about the course material and your Ghost setup, and I will help within reason. I am not tech support, but I am here to help you out.</p></div>
+<div class="faq" style="border-bottom:1px solid #26324D"><h3>Is there a money-back guarantee?</h3><p class="mut">Yes. The course is covered by a money-back guarantee, [REFUND WINDOW].</p></div>
+</div>
+</section>
+
+<section class="sec glow">
+<div class="w center" style="max-width:860px;text-align:center">
+<div class="eyebrow">Edge of David</div>
+<h2 style="font-size:46px;margin-bottom:20px">I run my blog, newsletter, and paid subscriptions <span class="hl">on Ghost.</span></h2>
+<p class="mut" style="margin:0 0 32px;font-size:20px">Learn my exact setup today. See you on the inside. David</p>
+<div style="display:flex;justify-content:center;align-items:baseline;gap:16px;margin-bottom:28px"><span class="price old">$97</span><span class="price">$39</span></div>
+<a class="btn" href="https://edgeofdavid.gumroad.com/l/ghost">Get instant access for $39</a>
+<p class="mut" style="font-size:14px;margin:24px 0 0">Ghost’s hosted plans are billed separately by Ghost.</p>
+</div>
+</section>
+
+<footer style="padding:32px 0;text-align:center;font-size:14px;color:#8B95AB">Modern Blogging with Ghost, by Edge of David</footer>
+
+</div>
+
+</body>
+</html>
